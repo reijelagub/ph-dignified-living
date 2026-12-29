@@ -10,8 +10,8 @@ import pandas as pd
 
 from stage09_calculator import FAVICON_LINK, to_ascii
 
-DEFAULT_SITE_URL = "https://kingssibal.github.io/ph-dignified-living"
-DEFAULT_REPO_URL = "https://github.com/KingSSIBAL/ph-dignified-living"
+DEFAULT_SITE_URL = "https://reijelagub.github.io/ph-dignified-living"
+DEFAULT_REPO_URL = "https://github.com/reijelagub/ph-dignified-living"
 
 _PILLAR_PLAIN = [
     ("p1_food_fort", "Food (everyday nutritious meals)", "#0284c7"),
@@ -438,7 +438,7 @@ def build_summary_html(out_dir: Path, base_css: str, date_str: str, site_url: st
     </div>
   </div>
 </div></main>
-<footer><div class="wrap"><p style="margin:0;">Updated {html_mod.escape(date_str, quote=True)}. Built from official Philippine Statistics Authority surveys (FIES, FIES-LFS, APIS), DOE LPG prices, MWSS-RO water tariffs, LTFRB fare guides, DOLE-NWPC wage orders, BSP RREPI, NDHS 2022, Meralco rates archive (2022-2026), NEA reports (2024-2025), and PhilHealth Stats &amp; Charts (2022-2026 1H). See <a href="index.html">Full Report</a> &middot; <a href="calculator.html">Calculator</a> &middot; <a href="methodology.html">Methodology</a> &middot; <a href="data-policy.html">Data Policy</a>.</p><p class="cite-note"><strong>About / Cite &amp; Verify:</strong> Philippine Dignified Living Cost Project (2026), <em>The Cost of a Dignified Life in the Philippines (2021-2026, v2.0)</em>. This benchmark complements the official PSA survival poverty line using PSA's own public-use microdata and official agency schedules. Full code, frozen CSVs, and replication docs: <a href="{DEFAULT_REPO_URL}" target="_blank" rel="noopener noreferrer">github.com/KingSSIBAL/ph-dignified-living</a> (Code: MIT; Report, figures &amp; derived CSVs: CC-BY-4.0).</p></div></footer>
+<footer><div class="wrap"><p style="margin:0;">Updated {html_mod.escape(date_str, quote=True)}. Built from official Philippine Statistics Authority surveys (FIES, FIES-LFS, APIS), DOE LPG prices, MWSS-RO water tariffs, LTFRB fare guides, DOLE-NWPC wage orders, BSP RREPI, NDHS 2022, Meralco rates archive (2022-2026), NEA reports (2024-2025), and PhilHealth Stats &amp; Charts (2022-2026 1H). See <a href="index.html">Full Report</a> &middot; <a href="calculator.html">Calculator</a> &middot; <a href="methodology.html">Methodology</a> &middot; <a href="data-policy.html">Data Policy</a>.</p><p class="cite-note"><strong>About / Cite &amp; Verify:</strong> Philippine Dignified Living Cost Project (2026), <em>The Cost of a Dignified Life in the Philippines (2021-2026, v2.0)</em>. This benchmark complements the official PSA survival poverty line using PSA's own public-use microdata and official agency schedules. Full code, frozen CSVs, and replication docs: <a href="{DEFAULT_REPO_URL}" target="_blank" rel="noopener noreferrer">github.com/reijelagub/ph-dignified-living</a> (Code: MIT; Report, figures &amp; derived CSVs: CC-BY-4.0).</p></div></footer>
 <script>
 (function () {{
   let openedForPrint = [];

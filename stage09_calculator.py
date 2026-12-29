@@ -8,7 +8,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-DEFAULT_SITE_URL = "https://kingssibal.github.io/ph-dignified-living"
+DEFAULT_SITE_URL = "https://reijelagub.github.io/ph-dignified-living"
 FAVICON_LINK = '<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%230f172a%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-family=%27Arial,sans-serif%27 font-size=%2716%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%2338bdf8%27%3EPH%3C/text%3E%3C/svg%3E">'
 
 
@@ -175,7 +175,7 @@ def build_calculator_html(out_dir: Path, base_css: str, site_url: str = DEFAULT_
   <div class="kicker">Interactive Client-Side Tool &middot; Zero Server Calls</div>
   <h1>Philippine Dignified Living Cost &amp; Living Wage Calculator</h1>
   <p class="subtitle">Estimate 2025-2026 10-pillar household budgets and RA 11199 / RA 11223 / HDMF 460 / TRAIN gross living wages across 18 regions, urban and rural strata, household compositions, disability tracks, and policy options.</p>
-  <nav class="meta" aria-label="Primary"><a href="index.html">&larr; Main Report</a><a href="summary.html">Plain-English Summary</a><a href="calculator.html" aria-current="page">Calculator</a><a href="roadmap.html">Literature &amp; Data</a><a href="manual-datasets.html">Manual Datasets</a><a href="methodology.html">Methodology</a><a href="data-policy.html">Data Policy</a><a href="bugs.html">Audit Log</a><span>Updated {escaped_date}</span><a href="https://github.com/KingSSIBAL/ph-dignified-living" target="_blank" rel="noopener noreferrer">GitHub Repo</a></nav>
+  <nav class="meta" aria-label="Primary"><a href="index.html">&larr; Main Report</a><a href="summary.html">Plain-English Summary</a><a href="calculator.html" aria-current="page">Calculator</a><a href="roadmap.html">Literature &amp; Data</a><a href="manual-datasets.html">Manual Datasets</a><a href="methodology.html">Methodology</a><a href="data-policy.html">Data Policy</a><a href="bugs.html">Audit Log</a><span>Updated {escaped_date}</span><a href="https://github.com/reijelagub/ph-dignified-living" target="_blank" rel="noopener noreferrer">GitHub Repo</a></nav>
 </div></header>
 <main id="main-content" tabindex="-1"><div class="wrap">
   <div class="calc-grid">
@@ -268,7 +268,7 @@ def build_calculator_html(out_dir: Path, base_css: str, site_url: str = DEFAULT_
 </div></main>
 <footer><div class="wrap">
   Philippine Dignified Living Cost Project (2026) &middot; Updated {escaped_date} &middot; Data built from frozen PSADA-compliant pipeline CSVs.<br>
-  <strong>About / Cite &amp; Verify:</strong> Full code, pipeline scripts, and derived CSVs are published at <a href="https://github.com/KingSSIBAL/ph-dignified-living" target="_blank" rel="noopener noreferrer">https://github.com/KingSSIBAL/ph-dignified-living</a>. License: Code: MIT; Report, figures &amp; derived CSVs: CC-BY-4.0.
+  <strong>About / Cite &amp; Verify:</strong> Full code, pipeline scripts, and derived CSVs are published at <a href="https://github.com/reijelagub/ph-dignified-living" target="_blank" rel="noopener noreferrer">https://github.com/reijelagub/ph-dignified-living</a>. License: Code: MIT; Report, figures &amp; derived CSVs: CC-BY-4.0.
 </div></footer>
 <script>
 const D = {data_json};

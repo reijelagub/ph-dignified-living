@@ -598,11 +598,11 @@ def test_summary_clarity_attribution_and_social_meta() -> None:
 
     # Item 4: Attribution, GitHub repo link, and PSA complementarity framing
     assert "About / Cite &amp; Verify:" in summ
-    assert "https://github.com/KingSSIBAL/ph-dignified-living" in summ
+    assert "https://github.com/reijelagub/ph-dignified-living" in summ
     assert "complements the official PSA survival poverty line" in summ
 
     # Item 5: Complete OG / Twitter metadata with absolute GitHub Pages URLs
-    base = "https://kingssibal.github.io/ph-dignified-living"
+    base = "https://reijelagub.github.io/ph-dignified-living"
     for html_txt, slug in ((summ, "summary.html"), (calc, "calculator.html")):
         for tag in (
             'property="og:title"',
@@ -663,7 +663,7 @@ def test_p0_p1_p2_sitewide_a11y_meta_and_encoding() -> None:
             'name="twitter:image"',
             "Updated 2026-12-25",
             "About / Cite &amp; Verify:",
-            "https://github.com/KingSSIBAL/ph-dignified-living",
+            "https://github.com/reijelagub/ph-dignified-living",
             "MIT",
             "CC-BY-4.0",
         ):

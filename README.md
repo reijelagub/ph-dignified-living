@@ -1,13 +1,13 @@
 # Philippine Dignified Living Cost & Living Wage Audit (2021-2026, v2.0)
 
-A reproducible analysis estimating the cost of a dignified life in the Philippines (2021-2026), built on the data and replication structure of [KingSSIBAL/ph-poverty-audit](https://github.com/KingSSIBAL/ph-poverty-audit).
+A reproducible analysis estimating the cost of a dignified life in the Philippines (2021-2026), built on the data and replication structure of [reijelagub/ph-poverty-audit](https://github.com/reijelagub/ph-poverty-audit).
 
 The pipeline combines PSA household surveys: 499,213 FIES households (2021, 2023, 2025), 163,268 FIES 2023 Vol. 2 / FIES-LFS 2023 households (100.00% join), 170,916 merged FIES-LFS 2025 households (685,830 individuals), and 124,671 APIS households (2019, 2020, 2022). Beyond surveys, the build pulls 13 live external open data feeds: PSA OpenSTAT (`PO_2024`, `OWS`, `PNHA`, `CMRPI`), HDX `cod-ab-phl`, Meta `RWI`, `Project CCHAIN`, NOAA `IBTrACS` (531 storms), `EM-DAT`, HuggingFace `BIR Zonal Values`, WB `PIP` + `CoHD`, WB/JMP WASH & Nutrition, and Sakay `GTFS`. Seven local official agency sources supply 8 `OK_LOCAL` feeds (NDHS 2022 produces both regional and spatial-domain outputs): MWSS-RO CY 2023-2026 tariffs, 8 official LTFRB fare guide PDFs, BSP RREPI, DHS Program NDHS 2022 aggregates, Meralco 2022-2026 monthly rates archive (60 mos / 180 PDFs), NEA 2024-2025 Annual Reports (121 ECs), and PhilHealth Stats & Charts 2022-2026 1H (5 PDFs). Pricing and take-home pay use 2025 DOE regional LPG prices, DOLE-NWPC 2021-2025 minimum wage orders, and enacted 2025 Philippine statutory tax schedules. All academic DOIs returned HTTP 200 via Crossref (`data/fetched/verified_dois.csv`).
 
 **Published Report & Interactive Calculator:**
-- **Plain-English Summary (1-Page Takeaways):** [https://kingssibal.github.io/ph-dignified-living/summary.html](https://kingssibal.github.io/ph-dignified-living/summary.html)
-- **Main Report (16 figures):** [https://kingssibal.github.io/ph-dignified-living/](https://kingssibal.github.io/ph-dignified-living/)
-- **Interactive Calculator:** [https://kingssibal.github.io/ph-dignified-living/calculator.html](https://kingssibal.github.io/ph-dignified-living/calculator.html) (Dual-Track PWD, cooling, childcare, and Sept 2026 statutory hike toggles; zero server calls)
+- **Plain-English Summary (1-Page Takeaways):** [https://reijelagub.github.io/ph-dignified-living/summary.html](https://reijelagub.github.io/ph-dignified-living/summary.html)
+- **Main Report (16 figures):** [https://reijelagub.github.io/ph-dignified-living/](https://reijelagub.github.io/ph-dignified-living/)
+- **Interactive Calculator:** [https://reijelagub.github.io/ph-dignified-living/calculator.html](https://reijelagub.github.io/ph-dignified-living/calculator.html) (Dual-Track PWD, cooling, childcare, and Sept 2026 statutory hike toggles; zero server calls)
 - Served from `docs/` via GitHub Pages alongside `summary.html`, `roadmap.html`, `manual-datasets.html`, `methodology.html`, `data-policy.html`, `bugs.html`, and `license.html`.
 
 **Documentation & Companion Guides:**

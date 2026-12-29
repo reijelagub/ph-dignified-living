@@ -39,7 +39,7 @@ BASE_URL = "https://www.meralco.com.ph"
 ARCHIVE_URL = f"{BASE_URL}/governance/regulatory/rates-archive"
 USER_AGENT = (
     "PH-Dignified-Living-Audit/2.0 "
-    "(public-archive-research; +https://github.com/KingSSIBAL/ph-dignified-living)"
+    "(public-archive-research; +https://github.com/reijelagub/ph-dignified-living)"
 )
 
 REPO_ROOT = Path(__file__).resolve().parent

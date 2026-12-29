@@ -26,8 +26,8 @@ from stage09_summary import build_summary_html
 from dls_io import atomic_to_csv, atomic_write_text, parse_cli, resolve_dirs
 
 ROOT = Path(__file__).resolve().parent
-DEFAULT_SITE_URL = "https://kingssibal.github.io/ph-dignified-living"
-DEFAULT_REPO_URL = "https://github.com/KingSSIBAL/ph-dignified-living"
+DEFAULT_SITE_URL = "https://reijelagub.github.io/ph-dignified-living"
+DEFAULT_REPO_URL = "https://github.com/reijelagub/ph-dignified-living"
 
 BASE_CSS = """    :root { --navy:#0f172a; --ink:#1e293b; --muted:#475569; --border:#e2e8f0; --bg:#ffffff; --tint:#f8fafc; --blue:#0369a1; --teal:#0d9488; --amber:#d97706; --coral:#dc2626; --purple:#7c3aed; }
     * { box-sizing:border-box; }
